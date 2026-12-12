@@ -1,0 +1,178 @@
+{
+ "AverageFemale_Head01": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/AverageFemale_Head01/Body/SKM_MHC_AverageFemale_Head01_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/AverageFemale_Head01/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 68.46230851113796
+ },
+ "AverageFemale_Head02": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/AverageFemale_Head02/Body/SKM_MHC_AverageFemale_Head02_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/AverageFemale_Head02/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 68.46230851113796
+ },
+ "AverageMale_Head01": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/AverageMale_Head01/Body/SKM_MHC_AverageMale_Head01_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/AverageMale_Head01/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 74.18859252333641
+ },
+ "AverageMale_Head02": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/AverageMale_Head02/Body/SKM_MHC_AverageMale_Head02_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/AverageMale_Head02/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 74.18859252333641
+ },
+ "HeavysetFemale_Head01": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetFemale_Head01/Body/SKM_MHC_HeavysetFemale_Head01_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/HeavysetFemale_Head01/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 66.5202012360096
+ },
+ "HeavysetFemale_Head02": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetFemale_Head02/Body/SKM_MHC_HeavysetFemale_Head02_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/HeavysetFemale_Head02/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 66.5202012360096
+ },
+ "HeavysetMale_Head01": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetMale_Head01/Body/SKM_MHC_HeavysetMale_Head01_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/HeavysetMale_Head01/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 75.09538286924362
+ },
+ "HeavysetMale_Head02": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetMale_Head02/Body/SKM_MHC_HeavysetMale_Head02_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/HeavysetMale_Head02/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 75.09538286924362
+ },
+ "ShortFemale_Head01": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/ShortFemale_Head01/Body/SKM_MHC_ShortFemale_Head01_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/ShortFemale_Head01/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 64.52638560533524
+ },
+ "ShortFemale_Head02": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/ShortFemale_Head02/Body/SKM_MHC_ShortFemale_Head02_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/ShortFemale_Head02/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 64.52638560533524
+ },
+ "ShortMale_Head01": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/ShortMale_Head01/Body/SKM_MHC_ShortMale_Head01_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/ShortMale_Head01/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 68.28912878036499
+ },
+ "ShortMale_Head02": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/ShortMale_Head02/Body/SKM_MHC_ShortMale_Head02_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/ShortMale_Head02/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 68.28912878036499
+ },
+ "TallFemale_head01": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/TallFemale_Head01/Body/SKM_MHC_TallFemale_head01_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/TallFemale_Head01/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 73.56003767251968
+ },
+ "TallFemale_head02": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/TallFemale_Head02/Body/SKM_MHC_TallFemale_head02_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/TallFemale_Head02/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 73.56003767251968
+ },
+ "TallMale_Head01": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/TallMale_Head01/Body/SKM_MHC_TallMale_Head01_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/TallMale_Head01/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 80.18629266321659
+ },
+ "TallMale_Head02": {
+  "ok": true,
+  "path": "/MetaHumanCrowdContent/Characters/Assembled/TallMale_Head02/Body/SKM_MHC_TallMale_Head02_BodyMesh",
+  "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel.metahuman_base_skel",
+  "materials": [
+   "body_shader_shader = /MetaHumanCrowdContent/Characters/Assembled/TallMale_Head02/Body/Materials/MI_Body_Baked_VT.MI_Body_Baked_VT"
+  ],
+  "lods": 4,
+  "verts_lod0": 32334,
+  "half_height_cm": 80.18629266321659
+ }
+}
