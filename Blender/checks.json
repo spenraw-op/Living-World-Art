@@ -1,0 +1,130 @@
+{
+  "AverageFemale_Head01": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "AverageFemale_Head02": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "AverageMale_Head01": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "AverageMale_Head02": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "HeavysetFemale_Head01": {
+    "bone_distance_m": {
+      "neck_01": 3.5766344915331255e-07,
+      "neck_02": 1.253911828959836e-07,
+      "head": 3.5765381275601035e-07
+    },
+    "meshes": 2
+  },
+  "HeavysetFemale_Head02": {
+    "bone_distance_m": {
+      "neck_01": 3.5766344915331255e-07,
+      "neck_02": 1.253911828959836e-07,
+      "head": 3.5765381275601035e-07
+    },
+    "meshes": 2
+  },
+  "HeavysetMale_Head01": {
+    "bone_distance_m": {
+      "neck_01": 2.390487839711446e-07,
+      "neck_02": 4.772171799490813e-07,
+      "head": 5.984977229636613e-07
+    },
+    "meshes": 2
+  },
+  "HeavysetMale_Head02": {
+    "bone_distance_m": {
+      "neck_01": 2.390487839711446e-07,
+      "neck_02": 4.772171799490813e-07,
+      "head": 5.984977229636613e-07
+    },
+    "meshes": 2
+  },
+  "ShortFemale_Head01": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "ShortFemale_Head02": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "ShortMale_Head01": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "ShortMale_Head02": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "TallFemale_head01": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "TallFemale_head02": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "TallMale_Head01": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  },
+  "TallMale_Head02": {
+    "bone_distance_m": {
+      "neck_01": 0.0,
+      "neck_02": 0.0,
+      "head": 0.0
+    },
+    "meshes": 2
+  }
+}

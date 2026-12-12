@@ -1,6 +1,6 @@
 # Living World · Emily’s art studio
 
-[Start a piece](#start-a-piece) · [Current session](SESSION.md) · [Game goals](Project/PROJECT_BRIEF.md) · [For your AI](AGENTS.md) · [Character files](MetaHumans/README.md)
+[Start a piece](#start-a-piece) · [Current session](SESSION.md) · [Game goals](Project/PROJECT_BRIEF.md) · [For your AI](AGENTS.md) · [16 Blender models](Blender/README.md) · [Unreal source](Unreal/README.md)
 
 | Baker | Guard |
 | --- | --- |
@@ -32,3 +32,4 @@ Open this folder in an assistant with access to the private repository, or paste
 **For Spencer.** From this art checkout, run `python Tools/refresh.py "../Living World"` to preview changed documents. Add `--apply` to refresh the eight selected files, review the Project diff, then commit and push. This is a manual snapshot. Emily’s AI can maintain the studio notes when granted write access. No game access or automatic publishing is configured.
 
 **Private project use.** Keep these assets within the Living World team. See the [Fab license](https://www.fab.com/eula) and [Epic sample documentation](https://dev.epicgames.com/documentation/metahuman/getting-started-with-metahuman-crowds-in-unreal-engine?application_version=5.8). Keep source assets out of public uploads and AI training.
+

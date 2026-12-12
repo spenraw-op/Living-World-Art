@@ -1,0 +1,114 @@
+{
+  "AverageFemale_Head01": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/AverageFemale_Head01/Face/SKM_MHC_AverageFemale_Head01_FaceMesh.SKM_MHC_AverageFemale_Head01_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/AverageFemale_Head01/Face/SKM_MHC_AverageFemale_Head01_FaceMesh_DNA.SKM_MHC_AverageFemale_Head01_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/AverageFemale_Head01/Body/SKM_MHC_AverageFemale_Head01_BodyMesh_DNA.SKM_MHC_AverageFemale_Head01_BodyMesh_DNA",
+    "lods": 8
+  },
+  "AverageFemale_Head02": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/AverageFemale_Head02/Face/SKM_MHC_AverageFemale_Head02_FaceMesh.SKM_MHC_AverageFemale_Head02_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/AverageFemale_Head02/Face/SKM_MHC_AverageFemale_Head02_FaceMesh_DNA.SKM_MHC_AverageFemale_Head02_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/AverageFemale_Head02/Body/SKM_MHC_AverageFemale_Head02_BodyMesh_DNA.SKM_MHC_AverageFemale_Head02_BodyMesh_DNA",
+    "lods": 8
+  },
+  "AverageMale_Head01": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/AverageMale_Head01/Face/SKM_MHC_AverageMale_Head01_FaceMesh.SKM_MHC_AverageMale_Head01_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/AverageMale_Head01/Face/SKM_MHC_AverageMale_Head01_FaceMesh_DNA.SKM_MHC_AverageMale_Head01_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/AverageMale_Head01/Body/SKM_MHC_AverageMale_Head01_BodyMesh_DNA.SKM_MHC_AverageMale_Head01_BodyMesh_DNA",
+    "lods": 8
+  },
+  "AverageMale_Head02": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/AverageMale_Head02/Face/SKM_MHC_AverageMale_Head02_FaceMesh.SKM_MHC_AverageMale_Head02_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/AverageMale_Head02/Face/SKM_MHC_AverageMale_Head02_FaceMesh_DNA.SKM_MHC_AverageMale_Head02_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/AverageMale_Head02/Body/SKM_MHC_AverageMale_Head02_BodyMesh_DNA.SKM_MHC_AverageMale_Head02_BodyMesh_DNA",
+    "lods": 8
+  },
+  "HeavysetFemale_Head01": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetFemale_Head01/Face/SKM_MHC_HeavysetFemale_Head01_FaceMesh.SKM_MHC_HeavysetFemale_Head01_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetFemale_Head01/Face/SKM_MHC_HeavysetFemale_Head01_FaceMesh_DNA.SKM_MHC_HeavysetFemale_Head01_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetFemale_Head01/Body/SKM_MHC_HeavysetFemale_Head01_BodyMesh_DNA.SKM_MHC_HeavysetFemale_Head01_BodyMesh_DNA",
+    "lods": 8
+  },
+  "HeavysetFemale_Head02": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetFemale_Head02/Face/SKM_MHC_HeavysetFemale_Head02_FaceMesh.SKM_MHC_HeavysetFemale_Head02_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetFemale_Head02/Face/SKM_MHC_HeavysetFemale_Head02_FaceMesh_DNA.SKM_MHC_HeavysetFemale_Head02_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetFemale_Head02/Body/SKM_MHC_HeavysetFemale_Head02_BodyMesh_DNA.SKM_MHC_HeavysetFemale_Head02_BodyMesh_DNA",
+    "lods": 8
+  },
+  "HeavysetMale_Head01": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetMale_Head01/Face/SKM_MHC_HeavysetMale_Head01_FaceMesh.SKM_MHC_HeavysetMale_Head01_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetMale_Head01/Face/SKM_MHC_HeavysetMale_Head01_FaceMesh_DNA.SKM_MHC_HeavysetMale_Head01_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetMale_Head01/Body/SKM_MHC_HeavysetMale_Head01_BodyMesh_DNA.SKM_MHC_HeavysetMale_Head01_BodyMesh_DNA",
+    "lods": 8
+  },
+  "HeavysetMale_Head02": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetMale_Head02/Face/SKM_MHC_HeavysetMale_Head02_FaceMesh.SKM_MHC_HeavysetMale_Head02_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetMale_Head02/Face/SKM_MHC_HeavysetMale_Head02_FaceMesh_DNA.SKM_MHC_HeavysetMale_Head02_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/HeavysetMale_Head02/Body/SKM_MHC_HeavysetMale_Head02_BodyMesh_DNA.SKM_MHC_HeavysetMale_Head02_BodyMesh_DNA",
+    "lods": 8
+  },
+  "ShortFemale_Head01": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/ShortFemale_Head01/Face/SKM_MHC_ShortFemale_Head01_FaceMesh.SKM_MHC_ShortFemale_Head01_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/ShortFemale_Head01/Face/SKM_MHC_ShortFemale_Head01_FaceMesh_DNA.SKM_MHC_ShortFemale_Head01_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/ShortFemale_Head01/Body/SKM_MHC_ShortFemale_Head01_BodyMesh_DNA.SKM_MHC_ShortFemale_Head01_BodyMesh_DNA",
+    "lods": 8
+  },
+  "ShortFemale_Head02": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/ShortFemale_Head02/Face/SKM_MHC_ShortFemale_Head02_FaceMesh.SKM_MHC_ShortFemale_Head02_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/ShortFemale_Head02/Face/SKM_MHC_ShortFemale_Head02_FaceMesh_DNA.SKM_MHC_ShortFemale_Head02_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/ShortFemale_Head02/Body/SKM_MHC_ShortFemale_Head02_BodyMesh_DNA.SKM_MHC_ShortFemale_Head02_BodyMesh_DNA",
+    "lods": 8
+  },
+  "ShortMale_Head01": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/ShortMale_Head01/Face/SKM_MHC_ShortMale_Head01_FaceMesh.SKM_MHC_ShortMale_Head01_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/ShortMale_Head01/Face/SKM_MHC_ShortMale_Head01_FaceMesh_DNA.SKM_MHC_ShortMale_Head01_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/ShortMale_Head01/Body/SKM_MHC_ShortMale_Head01_BodyMesh_DNA.SKM_MHC_ShortMale_Head01_BodyMesh_DNA",
+    "lods": 8
+  },
+  "ShortMale_Head02": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/ShortMale_Head02/Face/SKM_MHC_ShortMale_Head02_FaceMesh.SKM_MHC_ShortMale_Head02_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/ShortMale_Head02/Face/SKM_MHC_ShortMale_Head02_FaceMesh_DNA.SKM_MHC_ShortMale_Head02_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/ShortMale_Head02/Body/SKM_MHC_ShortMale_Head02_BodyMesh_DNA.SKM_MHC_ShortMale_Head02_BodyMesh_DNA",
+    "lods": 8
+  },
+  "TallFemale_head01": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/TallFemale_Head01/Face/SKM_MHC_TallFemale_head01_FaceMesh.SKM_MHC_TallFemale_head01_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/TallFemale_Head01/Face/SKM_MHC_TallFemale_head01_FaceMesh_DNA.SKM_MHC_TallFemale_head01_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/TallFemale_Head01/Body/SKM_MHC_TallFemale_head01_BodyMesh_DNA.SKM_MHC_TallFemale_head01_BodyMesh_DNA",
+    "lods": 8
+  },
+  "TallFemale_head02": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/TallFemale_Head02/Face/SKM_MHC_TallFemale_head02_FaceMesh.SKM_MHC_TallFemale_head02_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/TallFemale_Head02/Face/SKM_MHC_TallFemale_head02_FaceMesh_DNA.SKM_MHC_TallFemale_head02_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/TallFemale_Head02/Body/SKM_MHC_TallFemale_head02_BodyMesh_DNA.SKM_MHC_TallFemale_head02_BodyMesh_DNA",
+    "lods": 8
+  },
+  "TallMale_Head01": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/TallMale_Head01/Face/SKM_MHC_TallMale_Head01_FaceMesh.SKM_MHC_TallMale_Head01_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/TallMale_Head01/Face/SKM_MHC_TallMale_Head01_FaceMesh_DNA.SKM_MHC_TallMale_Head01_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/TallMale_Head01/Body/SKM_MHC_TallMale_Head01_BodyMesh_DNA.SKM_MHC_TallMale_Head01_BodyMesh_DNA",
+    "lods": 8
+  },
+  "TallMale_Head02": {
+    "face": "/MetaHumanCrowdContent/Characters/Assembled/TallMale_Head02/Face/SKM_MHC_TallMale_Head02_FaceMesh.SKM_MHC_TallMale_Head02_FaceMesh",
+    "skeleton": "/MetaHumanCrowdContent/Characters/Assembled/Common/Face/Face_Archetype_Skeleton.Face_Archetype_Skeleton",
+    "dna": "/MetaHumanCrowdContent/Characters/Assembled/TallMale_Head02/Face/SKM_MHC_TallMale_Head02_FaceMesh_DNA.SKM_MHC_TallMale_Head02_FaceMesh_DNA",
+    "body_dna": "/MetaHumanCrowdContent/Characters/Assembled/TallMale_Head02/Body/SKM_MHC_TallMale_Head02_BodyMesh_DNA.SKM_MHC_TallMale_Head02_BodyMesh_DNA",
+    "lods": 8
+  }
+}
